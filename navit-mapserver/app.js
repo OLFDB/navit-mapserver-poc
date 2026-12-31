@@ -45,19 +45,27 @@ const mobile = matchMedia('(max-width:760px)');
 const data = await fetch('countries.json').then(r=>r.json());
 for (const [code,[name,key,point,polygons]] of Object.entries(data)) {
   const path = new Path2D();
+  let area = 0;
   for (const poly of polygons) {
+    const outer = poly[0];
+    for (let i=1;i<outer.length;i++) {
+      const [x1,y1] = outer[i-1];
+      const [x2,y2] = outer[i];
+      area += x1*y2-x2*y1;
+    }
     for (const ring of poly) {
       path.moveTo(ring[0][0],-mercator(ring[0][1]));
       for (const [lon,lat] of ring.slice(1)) path.lineTo(lon,-mercator(lat));
       path.closePath();
     }
   }
-  const country = {code,name,key,path,lon:point[0],lat:-mercator(point[1]),files:[]};
+  const country = {code,name,key,path,area:Math.abs(area)*Math.cos(point[1]*Math.PI/180),lon:point[0],lat:-mercator(point[1]),files:[]};
   paths.push(country);
   if (key && (!countries.has(key) || ['AE','MY','IL','SN','HT','GG','IE','CN'].includes(code))) {
     countries.set(key,country);
   }
 }
+const labelOrder = [...paths].sort((a,b)=>b.area-a.area);
 const date = $('#date');
 const calendar = $('#calendar');
 const available = new Set();
@@ -383,8 +391,8 @@ function draw() {
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   const labels = [];
-  const priority = 'DE FR IT ES PL GB SE NO FI RU UA TR AT CH CZ NL BE DK RO HU PT GR CA US BR CN IN AU DZ EG JP MX';
-  for(const c of [...paths].sort((a,b)=>Number(priority.includes(b.code))-Number(priority.includes(a.code)))) {
+  ctx.font = '650 '+(scale<8?11:13)+'px DM, sans-serif';
+  for(const c of labelOrder) {
     const px=x+c.lon*scale, py=y+c.lat*scale;
     if(px<left || px>width || py<0 || py>height-bottom) continue;
     if(!c.path || !data[c.code][3].length) {
@@ -393,10 +401,9 @@ function draw() {
       ctx.arc(px,py,4,0,Math.PI*2);
       ctx.fill();
     }
-    if(scale<12 && !priority.includes(c.code)) continue;
-    ctx.font = '650 '+(scale<8?11:13)+'px DM, sans-serif';
-    const w=ctx.measureText(c.name).width/2+8;
-    if(labels.some(l=>Math.abs(l.x-px)<l.w+w && Math.abs(l.y-py)<24)) continue;
+    const w=ctx.measureText(c.name).width/2+4;
+    if(px-w<left || px+w>width || py<9 || py>height-bottom-9) continue;
+    if(labels.some(l=>Math.abs(l.x-px)<l.w+w && Math.abs(l.y-py)<18)) continue;
     labels.push({x:px,y:py,w});
     ctx.fillStyle = c.key && (c.key===hovered?.key || c.key===selected?.key) ? 'white' : '#355c53';
     ctx.fillText(c.name,px,py);
