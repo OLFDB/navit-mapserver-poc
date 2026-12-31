@@ -42,6 +42,66 @@ build step or package installation.
 | [favicon.ico](favicon.ico) | Browser tab icon derived from the Navit logo |
 | [dm-sans.ttf](dm-sans.ttf), [OFL.txt](OFL.txt) | Local DM Sans font and license |
 
+### Publish with GitHub Pages
+
+The [GitHub Pages site](https://olfdb.github.io/navit-mapserver-poc/) hosts
+the map server and its [user guide](https://olfdb.github.io/navit-mapserver-poc/user-guide/index.html).
+The [Pages workflow](.github/workflows/pages.yml) publishes the site on every
+push to `master`. A push publishes the committed files from GitHub, so you
+can skip the local ZIP build.
+
+#### One-time setup
+
+1. Open [Settings → Pages](https://github.com/OLFDB/navit-mapserver-poc/settings/pages)
+   with repository admin or maintainer access. For a fork, open the Pages
+   settings of your own repository.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+   See [GitHub's publishing source guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+3. Check that `.github/workflows/pages.yml` and `build.py` are on the
+   default branch. The workflow listens for pushes to `master`. If your
+   fork uses a different branch, update `on.push.branches` in the workflow.
+4. If you have local changes to the workflow or build script, commit and
+   push them from the repository root.
+
+   ```sh
+   git add .github/workflows/pages.yml build.py
+   git commit -m "Publish Navit Map Server to GitHub Pages"
+   git push origin master
+   ```
+
+   If the files are already on GitHub, start the first deployment manually
+   as described below.
+
+#### Run and verify a deployment
+
+Open [Actions](https://github.com/OLFDB/navit-mapserver-poc/actions), select
+**Publish Navit Map Server**, then choose **Run workflow**, select
+`master` and confirm with **Run workflow**. This also lets you republish
+an existing commit. [GitHub's manual workflow guide](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
+
+The **build** job installs the documentation dependencies, builds the
+Sphinx guide and runs `python build.py --pages`. It uploads only the
+`navit-mapserver/` directory. The **deploy** job publishes that artifact
+to the `github-pages` environment. It uses the workflow's `pages: write`
+and `id-token: write` permissions.
+
+After both jobs succeed, open the URL shown in the deployment. Check the
+Git version in the footer against the deployed commit, select a country
+and open **User guide**. For a fork, use the URL shown by GitHub instead
+of the example above.
+
+If a job fails, open its log under **Actions**. For a build failure, check
+the Sphinx and Python output. For a deployment failure, check the Pages
+source, the workflow permissions and any approval required by the
+`github-pages` environment.
+
+GitHub Pages serves `index.html` at the project URL. The Pages build
+removes `.htaccess` from the output and adds the Content Security Policy
+to the HTML pages as a meta tag. This form of CSP cannot enforce
+`frame-ancestors`. The browser still downloads the maps directly from GitHub.
+
+### Deploy to Apache
+
 The archive `navit-mapserver.zip` contains these files and the HTML user guide
 in `user-guide/`. The **User guide** link opens `user-guide/index.html`. Extract them
 together into a public web directory. Relative paths allow deployment at
