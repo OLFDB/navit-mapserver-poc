@@ -1,0 +1,1655 @@
+{
+ "tag_name": "2026-11-12",
+ "assets": [
+  {
+   "name": "africa-algeria-2026-11-12.bin",
+   "size": 215817750,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-algeria-2026-11-12.bin"
+  },
+  {
+   "name": "africa-angola-2026-11-12.bin",
+   "size": 85150693,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-angola-2026-11-12.bin"
+  },
+  {
+   "name": "africa-benin-2026-11-12.bin",
+   "size": 45089440,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-benin-2026-11-12.bin"
+  },
+  {
+   "name": "africa-botswana-2026-11-12.bin",
+   "size": 89241439,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-botswana-2026-11-12.bin"
+  },
+  {
+   "name": "africa-burkina-faso-2026-11-12.bin",
+   "size": 79368400,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-burkina-faso-2026-11-12.bin"
+  },
+  {
+   "name": "africa-burundi-2026-11-12.bin",
+   "size": 42298866,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-burundi-2026-11-12.bin"
+  },
+  {
+   "name": "africa-cameroon-2026-11-12.bin",
+   "size": 249049356,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-cameroon-2026-11-12.bin"
+  },
+  {
+   "name": "africa-canary-islands-2026-11-12.bin",
+   "size": 49087929,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-canary-islands-2026-11-12.bin"
+  },
+  {
+   "name": "africa-cape-verde-2026-11-12.bin",
+   "size": 10545001,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-cape-verde-2026-11-12.bin"
+  },
+  {
+   "name": "africa-central-african-republic-2026-11-12.bin",
+   "size": 158843705,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-central-african-republic-2026-11-12.bin"
+  },
+  {
+   "name": "africa-chad-2026-11-12.bin",
+   "size": 123235855,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-chad-2026-11-12.bin"
+  },
+  {
+   "name": "africa-comores-2026-11-12.bin",
+   "size": 3655241,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-comores-2026-11-12.bin"
+  },
+  {
+   "name": "africa-congo-brazzaville-2026-11-12.bin",
+   "size": 35324765,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-congo-brazzaville-2026-11-12.bin"
+  },
+  {
+   "name": "africa-congo-democratic-republic-2026-11-12.bin",
+   "size": 453841656,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-congo-democratic-republic-2026-11-12.bin"
+  },
+  {
+   "name": "africa-djibouti-2026-11-12.bin",
+   "size": 6456837,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-djibouti-2026-11-12.bin"
+  },
+  {
+   "name": "africa-egypt-2026-11-12.bin",
+   "size": 159160853,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-egypt-2026-11-12.bin"
+  },
+  {
+   "name": "africa-equatorial-guinea-2026-11-12.bin",
+   "size": 6526249,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-equatorial-guinea-2026-11-12.bin"
+  },
+  {
+   "name": "africa-eritrea-2026-11-12.bin",
+   "size": 31913920,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-eritrea-2026-11-12.bin"
+  },
+  {
+   "name": "africa-ethiopia-2026-11-12.bin",
+   "size": 135831332,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-ethiopia-2026-11-12.bin"
+  },
+  {
+   "name": "africa-gabon-2026-11-12.bin",
+   "size": 29771831,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-gabon-2026-11-12.bin"
+  },
+  {
+   "name": "africa-ghana-2026-11-12.bin",
+   "size": 102684763,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-ghana-2026-11-12.bin"
+  },
+  {
+   "name": "africa-guinea-2026-11-12.bin",
+   "size": 109321713,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-guinea-2026-11-12.bin"
+  },
+  {
+   "name": "africa-guinea-bissau-2026-11-12.bin",
+   "size": 11120170,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-guinea-bissau-2026-11-12.bin"
+  },
+  {
+   "name": "africa-ivory-coast-2026-11-12.bin",
+   "size": 77229669,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-ivory-coast-2026-11-12.bin"
+  },
+  {
+   "name": "africa-kenya-2026-11-12.bin",
+   "size": 317626690,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-kenya-2026-11-12.bin"
+  },
+  {
+   "name": "africa-lesotho-2026-11-12.bin",
+   "size": 111056822,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-lesotho-2026-11-12.bin"
+  },
+  {
+   "name": "africa-liberia-2026-11-12.bin",
+   "size": 31447511,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-liberia-2026-11-12.bin"
+  },
+  {
+   "name": "africa-libya-2026-11-12.bin",
+   "size": 68431794,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-libya-2026-11-12.bin"
+  },
+  {
+   "name": "africa-madagascar-2026-11-12.bin",
+   "size": 393139820,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-madagascar-2026-11-12.bin"
+  },
+  {
+   "name": "africa-malawi-2026-11-12.bin",
+   "size": 140986339,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-malawi-2026-11-12.bin"
+  },
+  {
+   "name": "africa-mali-2026-11-12.bin",
+   "size": 194094862,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-mali-2026-11-12.bin"
+  },
+  {
+   "name": "africa-mauritania-2026-11-12.bin",
+   "size": 26621927,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-mauritania-2026-11-12.bin"
+  },
+  {
+   "name": "africa-mauritius-2026-11-12.bin",
+   "size": 9053927,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-mauritius-2026-11-12.bin"
+  },
+  {
+   "name": "africa-morocco-2026-11-12.bin",
+   "size": 185698077,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-morocco-2026-11-12.bin"
+  },
+  {
+   "name": "africa-mozambique-2026-11-12.bin",
+   "size": 238204145,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-mozambique-2026-11-12.bin"
+  },
+  {
+   "name": "africa-namibia-2026-11-12.bin",
+   "size": 50103317,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-namibia-2026-11-12.bin"
+  },
+  {
+   "name": "africa-niger-2026-11-12.bin",
+   "size": 71282188,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-niger-2026-11-12.bin"
+  },
+  {
+   "name": "africa-nigeria-2026-11-12.bin",
+   "size": 659923301,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-nigeria-2026-11-12.bin"
+  },
+  {
+   "name": "africa-rwanda-2026-11-12.bin",
+   "size": 67091115,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-rwanda-2026-11-12.bin"
+  },
+  {
+   "name": "africa-saint-helena-ascension-and-tristan-da-cunha-2026-11-12.bin",
+   "size": 823115,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-saint-helena-ascension-and-tristan-da-cunha-2026-11-12.bin"
+  },
+  {
+   "name": "africa-sao-tome-and-principe-2026-11-12.bin",
+   "size": 1291464,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-sao-tome-and-principe-2026-11-12.bin"
+  },
+  {
+   "name": "africa-senegal-and-gambia-2026-11-12.bin",
+   "size": 100474099,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-senegal-and-gambia-2026-11-12.bin"
+  },
+  {
+   "name": "africa-seychelles-2026-11-12.bin",
+   "size": 2641243,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-seychelles-2026-11-12.bin"
+  },
+  {
+   "name": "africa-sierra-leone-2026-11-12.bin",
+   "size": 38875261,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-sierra-leone-2026-11-12.bin"
+  },
+  {
+   "name": "africa-somalia-2026-11-12.bin",
+   "size": 216182976,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-somalia-2026-11-12.bin"
+  },
+  {
+   "name": "africa-south-africa-2026-11-12.bin",
+   "size": 408208829,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-south-africa-2026-11-12.bin"
+  },
+  {
+   "name": "africa-south-sudan-2026-11-12.bin",
+   "size": 139336193,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-south-sudan-2026-11-12.bin"
+  },
+  {
+   "name": "africa-sudan-2026-11-12.bin",
+   "size": 210369367,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-sudan-2026-11-12.bin"
+  },
+  {
+   "name": "africa-swaziland-2026-11-12.bin",
+   "size": 28959704,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-swaziland-2026-11-12.bin"
+  },
+  {
+   "name": "africa-tanzania-2026-11-12.bin",
+   "size": 630336063,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-tanzania-2026-11-12.bin"
+  },
+  {
+   "name": "africa-togo-2026-11-12.bin",
+   "size": 55696164,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-togo-2026-11-12.bin"
+  },
+  {
+   "name": "africa-tunisia-2026-11-12.bin",
+   "size": 65594317,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-tunisia-2026-11-12.bin"
+  },
+  {
+   "name": "africa-uganda-2026-11-12.bin",
+   "size": 369222606,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-uganda-2026-11-12.bin"
+  },
+  {
+   "name": "africa-zambia-2026-11-12.bin",
+   "size": 243620307,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-zambia-2026-11-12.bin"
+  },
+  {
+   "name": "africa-zimbabwe-2026-11-12.bin",
+   "size": 165293170,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/africa-zimbabwe-2026-11-12.bin"
+  },
+  {
+   "name": "antarctica-2026-11-12.bin",
+   "size": 39245043,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/antarctica-2026-11-12.bin"
+  },
+  {
+   "name": "asia-afghanistan-2026-11-12.bin",
+   "size": 103829888,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-afghanistan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-armenia-2026-11-12.bin",
+   "size": 53360161,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-armenia-2026-11-12.bin"
+  },
+  {
+   "name": "asia-azerbaijan-2026-11-12.bin",
+   "size": 42944968,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-azerbaijan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-bangladesh-2026-11-12.bin",
+   "size": 339310537,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-bangladesh-2026-11-12.bin"
+  },
+  {
+   "name": "asia-bhutan-2026-11-12.bin",
+   "size": 23995550,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-bhutan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-cambodia-2026-11-12.bin",
+   "size": 33614518,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-cambodia-2026-11-12.bin"
+  },
+  {
+   "name": "asia-china-2026-11-12.bin",
+   "size": 1510907243,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-china-2026-11-12.bin"
+  },
+  {
+   "name": "asia-gcc-states-2026-11-12.bin",
+   "size": 220904352,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-gcc-states-2026-11-12.bin"
+  },
+  {
+   "name": "asia-india-2026-11-12.bin",
+   "size": 1473457502,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-india-2026-11-12.bin"
+  },
+  {
+   "name": "asia-indonesia-2026-11-12.bin",
+   "size": 1527538328,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-indonesia-2026-11-12.bin"
+  },
+  {
+   "name": "asia-iran-2026-11-12.bin",
+   "size": 196741336,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-iran-2026-11-12.bin"
+  },
+  {
+   "name": "asia-iraq-2026-11-12.bin",
+   "size": 83038307,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-iraq-2026-11-12.bin"
+  },
+  {
+   "name": "asia-israel-and-palestine-2026-11-12.bin",
+   "size": 87174817,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-israel-and-palestine-2026-11-12.bin"
+  },
+  {
+   "name": "asia-japan-2026-11-12.bin",
+   "size": 1882379361,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-japan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-jordan-2026-11-12.bin",
+   "size": 23851751,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-jordan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-kazakhstan-2026-11-12.bin",
+   "size": 227828433,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-kazakhstan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-kyrgyzstan-2026-11-12.bin",
+   "size": 92322231,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-kyrgyzstan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-laos-2026-11-12.bin",
+   "size": 48000090,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-laos-2026-11-12.bin"
+  },
+  {
+   "name": "asia-lebanon-2026-11-12.bin",
+   "size": 43666679,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-lebanon-2026-11-12.bin"
+  },
+  {
+   "name": "asia-malaysia-singapore-brunei-2026-11-12.bin",
+   "size": 201187570,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-malaysia-singapore-brunei-2026-11-12.bin"
+  },
+  {
+   "name": "asia-maldives-2026-11-12.bin",
+   "size": 3220059,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-maldives-2026-11-12.bin"
+  },
+  {
+   "name": "asia-mongolia-2026-11-12.bin",
+   "size": 61619895,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-mongolia-2026-11-12.bin"
+  },
+  {
+   "name": "asia-myanmar-2026-11-12.bin",
+   "size": 267878979,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-myanmar-2026-11-12.bin"
+  },
+  {
+   "name": "asia-nepal-2026-11-12.bin",
+   "size": 393290983,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-nepal-2026-11-12.bin"
+  },
+  {
+   "name": "asia-north-korea-2026-11-12.bin",
+   "size": 93403799,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-north-korea-2026-11-12.bin"
+  },
+  {
+   "name": "asia-pakistan-2026-11-12.bin",
+   "size": 150549031,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-pakistan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-philippines-2026-11-12.bin",
+   "size": 535764709,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-philippines-2026-11-12.bin"
+  },
+  {
+   "name": "asia-south-korea-2026-11-12.bin",
+   "size": 253053122,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-south-korea-2026-11-12.bin"
+  },
+  {
+   "name": "asia-sri-lanka-2026-11-12.bin",
+   "size": 129525184,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-sri-lanka-2026-11-12.bin"
+  },
+  {
+   "name": "asia-syria-2026-11-12.bin",
+   "size": 76333746,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-syria-2026-11-12.bin"
+  },
+  {
+   "name": "asia-taiwan-2026-11-12.bin",
+   "size": 213865874,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-taiwan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-tajikistan-2026-11-12.bin",
+   "size": 43166083,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-tajikistan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-thailand-2026-11-12.bin",
+   "size": 269917314,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-thailand-2026-11-12.bin"
+  },
+  {
+   "name": "asia-turkmenistan-2026-11-12.bin",
+   "size": 24363945,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-turkmenistan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-uzbekistan-2026-11-12.bin",
+   "size": 117068277,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-uzbekistan-2026-11-12.bin"
+  },
+  {
+   "name": "asia-vietnam-2026-11-12.bin",
+   "size": 275540650,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-vietnam-2026-11-12.bin"
+  },
+  {
+   "name": "asia-yemen-2026-11-12.bin",
+   "size": 44542640,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/asia-yemen-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-american-oceania-2026-11-12.bin",
+   "size": 5146140,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-american-oceania-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-australia-2026-11-12.bin",
+   "size": 883906091,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-australia-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-cook-islands-2026-11-12.bin",
+   "size": 952570,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-cook-islands-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-fiji-2026-11-12.bin",
+   "size": 15818198,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-fiji-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-ile-de-clipperton-2026-11-12.bin",
+   "size": 19450,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-ile-de-clipperton-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-kiribati-2026-11-12.bin",
+   "size": 2646283,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-kiribati-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-marshall-islands-2026-11-12.bin",
+   "size": 4458412,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-marshall-islands-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-micronesia-2026-11-12.bin",
+   "size": 2139050,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-micronesia-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-nauru-2026-11-12.bin",
+   "size": 238870,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-nauru-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-new-caledonia-2026-11-12.bin",
+   "size": 13367595,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-new-caledonia-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-new-zealand-2026-11-12.bin",
+   "size": 361973738,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-new-zealand-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-niue-2026-11-12.bin",
+   "size": 379968,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-niue-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-palau-2026-11-12.bin",
+   "size": 949900,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-palau-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-papua-new-guinea-2026-11-12.bin",
+   "size": 55433717,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-papua-new-guinea-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-pitcairn-islands-2026-11-12.bin",
+   "size": 115358,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-pitcairn-islands-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-polynesie-francaise-2026-11-12.bin",
+   "size": 19003805,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-polynesie-francaise-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-samoa-2026-11-12.bin",
+   "size": 3141191,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-samoa-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-solomon-islands-2026-11-12.bin",
+   "size": 17820473,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-solomon-islands-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-tokelau-2026-11-12.bin",
+   "size": 144951,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-tokelau-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-tonga-2026-11-12.bin",
+   "size": 4340703,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-tonga-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-tuvalu-2026-11-12.bin",
+   "size": 360048,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-tuvalu-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-vanuatu-2026-11-12.bin",
+   "size": 7832546,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-vanuatu-2026-11-12.bin"
+  },
+  {
+   "name": "australia-oceania-wallis-et-futuna-2026-11-12.bin",
+   "size": 560441,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/australia-oceania-wallis-et-futuna-2026-11-12.bin"
+  },
+  {
+   "name": "central-america-bahamas-2026-11-12.bin",
+   "size": 13861157,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/central-america-bahamas-2026-11-12.bin"
+  },
+  {
+   "name": "central-america-belize-2026-11-12.bin",
+   "size": 21918216,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/central-america-belize-2026-11-12.bin"
+  },
+  {
+   "name": "central-america-costa-rica-2026-11-12.bin",
+   "size": 32967539,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/central-america-costa-rica-2026-11-12.bin"
+  },
+  {
+   "name": "central-america-cuba-2026-11-12.bin",
+   "size": 54832136,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/central-america-cuba-2026-11-12.bin"
+  },
+  {
+   "name": "central-america-el-salvador-2026-11-12.bin",
+   "size": 33072579,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/central-america-el-salvador-2026-11-12.bin"
+  },
+  {
+   "name": "central-america-guatemala-2026-11-12.bin",
+   "size": 118430658,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/central-america-guatemala-2026-11-12.bin"
+  },
+  {
+   "name": "central-america-haiti-and-domrep-2026-11-12.bin",
+   "size": 73712485,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/central-america-haiti-and-domrep-2026-11-12.bin"
+  },
+  {
+   "name": "central-america-honduras-2026-11-12.bin",
+   "size": 67781993,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/central-america-honduras-2026-11-12.bin"
+  },
+  {
+   "name": "central-america-jamaica-2026-11-12.bin",
+   "size": 35522000,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/central-america-jamaica-2026-11-12.bin"
+  },
+  {
+   "name": "central-america-nicaragua-2026-11-12.bin",
+   "size": 65348385,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/central-america-nicaragua-2026-11-12.bin"
+  },
+  {
+   "name": "europe-albania-2026-11-12.bin",
+   "size": 47933460,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-albania-2026-11-12.bin"
+  },
+  {
+   "name": "europe-andorra-2026-11-12.bin",
+   "size": 3205168,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-andorra-2026-11-12.bin"
+  },
+  {
+   "name": "europe-austria-2026-11-12.bin",
+   "size": 649472709,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-austria-2026-11-12.bin"
+  },
+  {
+   "name": "europe-azores-2026-11-12.bin",
+   "size": 17804058,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-azores-2026-11-12.bin"
+  },
+  {
+   "name": "europe-belarus-2026-11-12.bin",
+   "size": 308844016,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-belarus-2026-11-12.bin"
+  },
+  {
+   "name": "europe-belgium-2026-11-12.bin",
+   "size": 536346461,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-belgium-2026-11-12.bin"
+  },
+  {
+   "name": "europe-bosnia-herzegovina-2026-11-12.bin",
+   "size": 156609765,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-bosnia-herzegovina-2026-11-12.bin"
+  },
+  {
+   "name": "europe-bulgaria-2026-11-12.bin",
+   "size": 159513117,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-bulgaria-2026-11-12.bin"
+  },
+  {
+   "name": "europe-croatia-2026-11-12.bin",
+   "size": 177765138,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-croatia-2026-11-12.bin"
+  },
+  {
+   "name": "europe-cyprus-2026-11-12.bin",
+   "size": 32590891,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-cyprus-2026-11-12.bin"
+  },
+  {
+   "name": "europe-czech-republic-2026-11-12.bin",
+   "size": 727139013,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-czech-republic-2026-11-12.bin"
+  },
+  {
+   "name": "europe-denmark-2026-11-12.bin",
+   "size": 355438923,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-denmark-2026-11-12.bin"
+  },
+  {
+   "name": "europe-estonia-2026-11-12.bin",
+   "size": 102706439,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-estonia-2026-11-12.bin"
+  },
+  {
+   "name": "europe-faroe-islands-2026-11-12.bin",
+   "size": 8496478,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-faroe-islands-2026-11-12.bin"
+  },
+  {
+   "name": "europe-finland-2026-11-12.bin",
+   "size": 735674872,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-finland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-alsace-2026-11-12.bin",
+   "size": 94258003,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-alsace-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-aquitaine-2026-11-12.bin",
+   "size": 225633729,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-aquitaine-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-auvergne-2026-11-12.bin",
+   "size": 126066112,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-auvergne-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-basse-normandie-2026-11-12.bin",
+   "size": 109479241,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-basse-normandie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-bourgogne-2026-11-12.bin",
+   "size": 163058996,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-bourgogne-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-bretagne-2026-11-12.bin",
+   "size": 232053721,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-bretagne-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-centre-2026-11-12.bin",
+   "size": 188644995,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-centre-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-champagne-ardenne-2026-11-12.bin",
+   "size": 81936287,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-champagne-ardenne-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-corse-2026-11-12.bin",
+   "size": 27510192,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-corse-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-franche-comte-2026-11-12.bin",
+   "size": 99772366,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-franche-comte-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-guadeloupe-2026-11-12.bin",
+   "size": 19082944,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-guadeloupe-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-guyane-2026-11-12.bin",
+   "size": 12730335,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-guyane-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-haute-normandie-2026-11-12.bin",
+   "size": 82876150,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-haute-normandie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-ile-de-france-2026-11-12.bin",
+   "size": 232074737,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-ile-de-france-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-languedoc-roussillon-2026-11-12.bin",
+   "size": 201247700,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-languedoc-roussillon-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-limousin-2026-11-12.bin",
+   "size": 75529889,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-limousin-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-lorraine-2026-11-12.bin",
+   "size": 131651271,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-lorraine-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-martinique-2026-11-12.bin",
+   "size": 15232929,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-martinique-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-mayotte-2026-11-12.bin",
+   "size": 10645225,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-mayotte-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-midi-pyrenees-2026-11-12.bin",
+   "size": 280512961,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-midi-pyrenees-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-nord-pas-de-calais-2026-11-12.bin",
+   "size": 173963399,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-nord-pas-de-calais-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-pays-de-la-loire-2026-11-12.bin",
+   "size": 263656230,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-pays-de-la-loire-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-picardie-2026-11-12.bin",
+   "size": 109857858,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-picardie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-poitou-charentes-2026-11-12.bin",
+   "size": 160633687,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-poitou-charentes-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-provence-alpes-cote-d-azur-2026-11-12.bin",
+   "size": 268220653,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-provence-alpes-cote-d-azur-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-reunion-2026-11-12.bin",
+   "size": 23218224,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-reunion-2026-11-12.bin"
+  },
+  {
+   "name": "europe-france-rhone-alpes-2026-11-12.bin",
+   "size": 395588859,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-france-rhone-alpes-2026-11-12.bin"
+  },
+  {
+   "name": "europe-georgia-2026-11-12.bin",
+   "size": 88962828,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-georgia-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-baden-wuerttemberg-2026-11-12.bin",
+   "size": 478821659,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-baden-wuerttemberg-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-bayern-2026-11-12.bin",
+   "size": 636627380,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-bayern-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-berlin-2026-11-12.bin",
+   "size": 68313288,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-berlin-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-brandenburg-2026-11-12.bin",
+   "size": 220920099,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-brandenburg-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-bremen-2026-11-12.bin",
+   "size": 15428962,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-bremen-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-hamburg-2026-11-12.bin",
+   "size": 35507871,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-hamburg-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-hessen-2026-11-12.bin",
+   "size": 255103564,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-hessen-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-mecklenburg-vorpommern-2026-11-12.bin",
+   "size": 102108541,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-mecklenburg-vorpommern-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-niedersachsen-2026-11-12.bin",
+   "size": 381941859,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-niedersachsen-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-nordrhein-westfalen-2026-11-12.bin",
+   "size": 674879882,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-nordrhein-westfalen-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-rheinland-pfalz-2026-11-12.bin",
+   "size": 214455457,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-rheinland-pfalz-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-saarland-2026-11-12.bin",
+   "size": 40472229,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-saarland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-sachsen-2026-11-12.bin",
+   "size": 200108194,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-sachsen-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-sachsen-anhalt-2026-11-12.bin",
+   "size": 137742815,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-sachsen-anhalt-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-schleswig-holstein-2026-11-12.bin",
+   "size": 121247005,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-schleswig-holstein-2026-11-12.bin"
+  },
+  {
+   "name": "europe-germany-thueringen-2026-11-12.bin",
+   "size": 123477982,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-germany-thueringen-2026-11-12.bin"
+  },
+  {
+   "name": "europe-greece-2026-11-12.bin",
+   "size": 266669110,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-greece-2026-11-12.bin"
+  },
+  {
+   "name": "europe-guernsey-jersey-2026-11-12.bin",
+   "size": 2885565,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-guernsey-jersey-2026-11-12.bin"
+  },
+  {
+   "name": "europe-hungary-2026-11-12.bin",
+   "size": 279812388,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-hungary-2026-11-12.bin"
+  },
+  {
+   "name": "europe-iceland-2026-11-12.bin",
+   "size": 80062860,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-iceland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-ireland-and-northern-ireland-2026-11-12.bin",
+   "size": 379613207,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-ireland-and-northern-ireland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-isle-of-man-2026-11-12.bin",
+   "size": 4724961,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-isle-of-man-2026-11-12.bin"
+  },
+  {
+   "name": "europe-italy-centro-2026-11-12.bin",
+   "size": 324599949,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-italy-centro-2026-11-12.bin"
+  },
+  {
+   "name": "europe-italy-isole-2026-11-12.bin",
+   "size": 183814917,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-italy-isole-2026-11-12.bin"
+  },
+  {
+   "name": "europe-italy-nord-est-2026-11-12.bin",
+   "size": 515459575,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-italy-nord-est-2026-11-12.bin"
+  },
+  {
+   "name": "europe-italy-nord-ovest-2026-11-12.bin",
+   "size": 480779556,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-italy-nord-ovest-2026-11-12.bin"
+  },
+  {
+   "name": "europe-italy-sud-2026-11-12.bin",
+   "size": 401043906,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-italy-sud-2026-11-12.bin"
+  },
+  {
+   "name": "europe-kosovo-2026-11-12.bin",
+   "size": 27372864,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-kosovo-2026-11-12.bin"
+  },
+  {
+   "name": "europe-latvia-2026-11-12.bin",
+   "size": 113973319,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-latvia-2026-11-12.bin"
+  },
+  {
+   "name": "europe-liechtenstein-2026-11-12.bin",
+   "size": 2745472,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-liechtenstein-2026-11-12.bin"
+  },
+  {
+   "name": "europe-lithuania-2026-11-12.bin",
+   "size": 210696434,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-lithuania-2026-11-12.bin"
+  },
+  {
+   "name": "europe-luxembourg-2026-11-12.bin",
+   "size": 37207525,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-luxembourg-2026-11-12.bin"
+  },
+  {
+   "name": "europe-macedonia-2026-11-12.bin",
+   "size": 24406982,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-macedonia-2026-11-12.bin"
+  },
+  {
+   "name": "europe-malta-2026-11-12.bin",
+   "size": 6346534,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-malta-2026-11-12.bin"
+  },
+  {
+   "name": "europe-moldova-2026-11-12.bin",
+   "size": 96603431,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-moldova-2026-11-12.bin"
+  },
+  {
+   "name": "europe-monaco-2026-11-12.bin",
+   "size": 357902,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-monaco-2026-11-12.bin"
+  },
+  {
+   "name": "europe-montenegro-2026-11-12.bin",
+   "size": 28463763,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-montenegro-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-drenthe-2026-11-12.bin",
+   "size": 43710716,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-drenthe-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-flevoland-2026-11-12.bin",
+   "size": 27533926,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-flevoland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-friesland-2026-11-12.bin",
+   "size": 67591391,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-friesland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-gelderland-2026-11-12.bin",
+   "size": 132760463,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-gelderland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-groningen-2026-11-12.bin",
+   "size": 39377303,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-groningen-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-limburg-2026-11-12.bin",
+   "size": 69726969,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-limburg-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-noord-brabant-2026-11-12.bin",
+   "size": 145215095,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-noord-brabant-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-noord-holland-2026-11-12.bin",
+   "size": 138070262,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-noord-holland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-overijssel-2026-11-12.bin",
+   "size": 82088884,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-overijssel-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-utrecht-2026-11-12.bin",
+   "size": 68719084,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-utrecht-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-zeeland-2026-11-12.bin",
+   "size": 33977357,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-zeeland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-netherlands-zuid-holland-2026-11-12.bin",
+   "size": 158122533,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-netherlands-zuid-holland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-norway-2026-11-12.bin",
+   "size": 1493956144,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-norway-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-dolnoslaskie-2026-11-12.bin",
+   "size": 139128069,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-dolnoslaskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-kujawsko-pomorskie-2026-11-12.bin",
+   "size": 90953658,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-kujawsko-pomorskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-lodzkie-2026-11-12.bin",
+   "size": 118213201,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-lodzkie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-lubelskie-2026-11-12.bin",
+   "size": 112635075,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-lubelskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-lubuskie-2026-11-12.bin",
+   "size": 51993771,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-lubuskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-malopolskie-2026-11-12.bin",
+   "size": 170811992,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-malopolskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-mazowieckie-2026-11-12.bin",
+   "size": 249407109,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-mazowieckie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-opolskie-2026-11-12.bin",
+   "size": 45269318,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-opolskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-podkarpackie-2026-11-12.bin",
+   "size": 138812450,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-podkarpackie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-podlaskie-2026-11-12.bin",
+   "size": 66417022,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-podlaskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-pomorskie-2026-11-12.bin",
+   "size": 95120514,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-pomorskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-slaskie-2026-11-12.bin",
+   "size": 152605373,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-slaskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-swietokrzyskie-2026-11-12.bin",
+   "size": 75514336,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-swietokrzyskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-warminsko-mazurskie-2026-11-12.bin",
+   "size": 71937349,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-warminsko-mazurskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-wielkopolskie-2026-11-12.bin",
+   "size": 135510243,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-wielkopolskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-poland-zachodniopomorskie-2026-11-12.bin",
+   "size": 80747007,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-poland-zachodniopomorskie-2026-11-12.bin"
+  },
+  {
+   "name": "europe-portugal-2026-11-12.bin",
+   "size": 387382742,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-portugal-2026-11-12.bin"
+  },
+  {
+   "name": "europe-romania-2026-11-12.bin",
+   "size": 304750761,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-romania-2026-11-12.bin"
+  },
+  {
+   "name": "europe-serbia-2026-11-12.bin",
+   "size": 205806510,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-serbia-2026-11-12.bin"
+  },
+  {
+   "name": "europe-slovakia-2026-11-12.bin",
+   "size": 287072107,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-slovakia-2026-11-12.bin"
+  },
+  {
+   "name": "europe-slovenia-2026-11-12.bin",
+   "size": 335593897,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-slovenia-2026-11-12.bin"
+  },
+  {
+   "name": "europe-spain-2026-11-12.bin",
+   "size": 1356886330,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-spain-2026-11-12.bin"
+  },
+  {
+   "name": "europe-sweden-2026-11-12.bin",
+   "size": 974920995,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-sweden-2026-11-12.bin"
+  },
+  {
+   "name": "europe-switzerland-2026-11-12.bin",
+   "size": 439909148,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-switzerland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-turkey-2026-11-12.bin",
+   "size": 630251632,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-turkey-2026-11-12.bin"
+  },
+  {
+   "name": "europe-ukraine-2026-11-12.bin",
+   "size": 801222959,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-ukraine-2026-11-12.bin"
+  },
+  {
+   "name": "europe-united-kingdom-england-2026-11-12.bin",
+   "size": 1283776832,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-united-kingdom-england-2026-11-12.bin"
+  },
+  {
+   "name": "europe-united-kingdom-scotland-2026-11-12.bin",
+   "size": 279827476,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-united-kingdom-scotland-2026-11-12.bin"
+  },
+  {
+   "name": "europe-united-kingdom-wales-2026-11-12.bin",
+   "size": 123579106,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/europe-united-kingdom-wales-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-alberta-2026-11-12.bin",
+   "size": 302924004,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-alberta-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-british-columbia-2026-11-12.bin",
+   "size": 802255274,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-british-columbia-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-manitoba-2026-11-12.bin",
+   "size": 182273728,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-manitoba-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-new-brunswick-2026-11-12.bin",
+   "size": 59914983,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-new-brunswick-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-newfoundland-and-labrador-2026-11-12.bin",
+   "size": 224245974,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-newfoundland-and-labrador-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-northwest-territories-2026-11-12.bin",
+   "size": 318942147,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-northwest-territories-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-nova-scotia-2026-11-12.bin",
+   "size": 91648601,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-nova-scotia-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-nunavut-2026-11-12.bin",
+   "size": 979364958,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-nunavut-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-ontario-2026-11-12.bin",
+   "size": 924628854,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-ontario-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-prince-edward-island-2026-11-12.bin",
+   "size": 11490463,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-prince-edward-island-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-quebec-2026-11-12.bin",
+   "size": 908785812,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-quebec-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-saskatchewan-2026-11-12.bin",
+   "size": 105320795,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-saskatchewan-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-canada-yukon-2026-11-12.bin",
+   "size": 64452594,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-canada-yukon-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-greenland-2026-11-12.bin",
+   "size": 39713503,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-greenland-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-mexico-2026-11-12.bin",
+   "size": 534790828,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-mexico-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-alabama-2026-11-12.bin",
+   "size": 140273945,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-alabama-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-alaska-2026-11-12.bin",
+   "size": 152711993,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-alaska-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-arizona-2026-11-12.bin",
+   "size": 276522478,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-arizona-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-arkansas-2026-11-12.bin",
+   "size": 81842130,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-arkansas-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-california-2026-11-12.bin",
+   "size": 930155998,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-california-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-colorado-2026-11-12.bin",
+   "size": 321190460,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-colorado-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-connecticut-2026-11-12.bin",
+   "size": 161147296,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-connecticut-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-delaware-2026-11-12.bin",
+   "size": 19171131,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-delaware-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-district-of-columbia-2026-11-12.bin",
+   "size": 13364299,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-district-of-columbia-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-florida-2026-11-12.bin",
+   "size": 713960706,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-florida-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-georgia-2026-11-12.bin",
+   "size": 279510520,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-georgia-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-hawaii-2026-11-12.bin",
+   "size": 24379239,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-hawaii-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-idaho-2026-11-12.bin",
+   "size": 106204030,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-idaho-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-illinois-2026-11-12.bin",
+   "size": 299339095,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-illinois-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-indiana-2026-11-12.bin",
+   "size": 177824651,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-indiana-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-iowa-2026-11-12.bin",
+   "size": 111906850,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-iowa-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-kansas-2026-11-12.bin",
+   "size": 102747321,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-kansas-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-kentucky-2026-11-12.bin",
+   "size": 123426156,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-kentucky-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-louisiana-2026-11-12.bin",
+   "size": 134425989,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-louisiana-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-maine-2026-11-12.bin",
+   "size": 82950722,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-maine-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-maryland-2026-11-12.bin",
+   "size": 183562730,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-maryland-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-massachusetts-2026-11-12.bin",
+   "size": 245769425,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-massachusetts-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-michigan-2026-11-12.bin",
+   "size": 279287879,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-michigan-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-minnesota-2026-11-12.bin",
+   "size": 238526792,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-minnesota-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-mississippi-2026-11-12.bin",
+   "size": 67664778,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-mississippi-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-missouri-2026-11-12.bin",
+   "size": 173636153,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-missouri-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-montana-2026-11-12.bin",
+   "size": 82894897,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-montana-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-nebraska-2026-11-12.bin",
+   "size": 87457490,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-nebraska-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-nevada-2026-11-12.bin",
+   "size": 113423608,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-nevada-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-new-hampshire-2026-11-12.bin",
+   "size": 59994289,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-new-hampshire-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-new-jersey-2026-11-12.bin",
+   "size": 139764199,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-new-jersey-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-new-mexico-2026-11-12.bin",
+   "size": 119087499,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-new-mexico-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-new-york-2026-11-12.bin",
+   "size": 411544801,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-new-york-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-north-carolina-2026-11-12.bin",
+   "size": 353614186,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-north-carolina-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-north-dakota-2026-11-12.bin",
+   "size": 85380083,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-north-dakota-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-ohio-2026-11-12.bin",
+   "size": 284439007,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-ohio-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-oklahoma-2026-11-12.bin",
+   "size": 118417763,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-oklahoma-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-oregon-2026-11-12.bin",
+   "size": 194687555,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-oregon-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-pennsylvania-2026-11-12.bin",
+   "size": 297074398,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-pennsylvania-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-puerto-rico-2026-11-12.bin",
+   "size": 62726173,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-puerto-rico-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-rhode-island-2026-11-12.bin",
+   "size": 46001475,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-rhode-island-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-south-carolina-2026-11-12.bin",
+   "size": 145382202,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-south-carolina-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-south-dakota-2026-11-12.bin",
+   "size": 45060177,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-south-dakota-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-tennessee-2026-11-12.bin",
+   "size": 168338498,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-tennessee-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-texas-2026-11-12.bin",
+   "size": 588013287,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-texas-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-utah-2026-11-12.bin",
+   "size": 149962589,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-utah-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-vermont-2026-11-12.bin",
+   "size": 41004856,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-vermont-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-virginia-2026-11-12.bin",
+   "size": 357680660,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-virginia-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-washington-2026-11-12.bin",
+   "size": 309047247,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-washington-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-west-virginia-2026-11-12.bin",
+   "size": 111602987,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-west-virginia-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-wisconsin-2026-11-12.bin",
+   "size": 236740304,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-wisconsin-2026-11-12.bin"
+  },
+  {
+   "name": "north-america-us-wyoming-2026-11-12.bin",
+   "size": 96804120,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/north-america-us-wyoming-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-argentina-2026-11-12.bin",
+   "size": 421101436,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-argentina-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-bolivia-2026-11-12.bin",
+   "size": 169506475,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-bolivia-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-brazil-centro-oeste-2026-11-12.bin",
+   "size": 202423229,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-brazil-centro-oeste-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-brazil-nordeste-2026-11-12.bin",
+   "size": 403135354,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-brazil-nordeste-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-brazil-norte-2026-11-12.bin",
+   "size": 185753937,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-brazil-norte-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-brazil-sudeste-2026-11-12.bin",
+   "size": 874551101,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-brazil-sudeste-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-brazil-sul-2026-11-12.bin",
+   "size": 404468009,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-brazil-sul-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-chile-2026-11-12.bin",
+   "size": 380154011,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-chile-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-colombia-2026-11-12.bin",
+   "size": 278649354,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-colombia-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-ecuador-2026-11-12.bin",
+   "size": 108258043,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-ecuador-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-paraguay-2026-11-12.bin",
+   "size": 139274478,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-paraguay-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-peru-2026-11-12.bin",
+   "size": 227057263,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-peru-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-suriname-2026-11-12.bin",
+   "size": 20561410,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-suriname-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-uruguay-2026-11-12.bin",
+   "size": 44437900,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-uruguay-2026-11-12.bin"
+  },
+  {
+   "name": "south-america-venezuela-2026-11-12.bin",
+   "size": 143426480,
+   "browser_download_url": "https://github.com/navit-gps/gh-actions-mapserver/releases/download/2026-11-12/south-america-venezuela-2026-11-12.bin"
+  }
+ ]
+}

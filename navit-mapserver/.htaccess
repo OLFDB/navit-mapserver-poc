@@ -1,0 +1,7 @@
+DirectoryIndex disabled
+DirectoryIndex index.html
+
+RewriteEngine On
+RewriteRule ^(user-guide/)?$ $1index.html [END]
+
+Header always set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com/repos/navit-gps/gh-actions-mapserver/releases https://api.github.com/repos/navit-gps/gh-actions-mapserver/releases/; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"

@@ -1,0 +1,96 @@
+@font-face{font-family:DM;src:url(dm-sans.ttf);font-weight:100 1000}
+*{box-sizing:border-box}
+:root{font:15px DM,system-ui,sans-serif;color:#142e45;--blue:#1262e6;--line:#e4e9ef;--muted:#607387}
+body{margin:0;height:100dvh;display:flex;flex-direction:column}
+a,button,select,input{font:inherit;color:inherit}
+a{text-decoration:none}
+button,select{cursor:pointer;background:none;border:0}
+svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+header,.brand,.github,#release,.filter,.row,.search{display:flex;align-items:center}
+header{height:74px;padding:0 3%;background:white;box-shadow:0 1px 5px #16385214;z-index:2;gap:22px}
+.brand{font-size:27px;font-weight:800;letter-spacing:-1px;gap:10px}
+.compass{width:38px;height:38px}
+.subtitle{border-left:1px solid #d5dee6;padding-left:22px;font-size:17px;font-weight:500;color:#506376}
+#release{margin-left:auto;color:#496175;font-size:14px;gap:9px}
+#date{display:flex;align-items:center;justify-content:space-between;width:148px;height:39px;border:1px solid #d5dfe8;border-radius:9px;padding:0 10px;cursor:pointer}
+#date svg{width:18px}
+#calendar{margin:0;width:min(328px,100vw - 16px);max-height:calc(100dvh - 80px);padding:16px;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 36px #19395730;color:#142e45}
+.month{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.month button{font-size:26px;width:36px;height:36px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
+.days button{height:36px;font-weight:600;color:var(--blue);background:#eff6ff;border-radius:8px}
+.weekdays{font-size:12px;color:var(--muted);margin-bottom:8px}
+#calendar button:disabled{color:#a7b2be;background:none;cursor:default}
+#calendar button:enabled:hover,.days button[aria-current]{background:var(--blue);color:white;border-radius:8px}
+#calendarStatus:not(:empty){text-align:center;font-size:13px;margin-top:12px;color:var(--muted)}
+#calendarStatus button{color:var(--blue)}
+#date:focus{border-color:var(--blue)}
+#latest{color:var(--blue);font-weight:600;padding:7px 4px}
+#latest:disabled{color:#347c59;cursor:default}
+#notice{position:absolute;z-index:1;top:12px;left:50%;transform:translateX(-50%);background:#142e45;color:white;padding:10px 16px;border-radius:10px;font-size:14px;text-align:center;max-width:90%}
+main.loading #list,main.loading canvas{pointer-events:none;opacity:.65}
+.guide{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:600;white-space:nowrap}
+.guide:hover{color:var(--blue)}
+.github{gap:8px;font-weight:600;font-size:14px;border:1px solid #d8e0e8;border-radius:9px;padding:9px 14px}
+.github svg{fill:currentColor;stroke:none}
+main{position:relative;flex:1;min-height:0;background:#cce6f3;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+aside,.controls{position:absolute;background:white;box-shadow:0 5px 25px #23405a21,0 1px 4px #23405a12;border-radius:17px;overflow:hidden}
+aside{display:flex;flex-direction:column;left:28px;top:28px;bottom:28px;width:365px}
+section{padding:25px 24px 0}
+h1{font-size:24px;letter-spacing:-.7px;margin:0;font-weight:750}
+p{font-size:14px;color:var(--muted);margin:7px 0 20px}
+.search{border:1px solid #d5dfe8;background:#f8fafc;padding:0 13px;border-radius:10px;gap:10px;color:#778a9d}
+.search:focus-within{border-color:var(--blue)}
+input{min-width:0;width:100%;background:none;border:none;height:44px;outline:none;color:#142e45}
+.filter{justify-content:space-between;margin:16px 0 10px}
+select{font-weight:700;margin-left:-4px;max-width:65%;padding:5px 0}
+#count,.size{color:var(--muted);font-size:13px;font-weight:500}
+#list{overflow:auto;flex:1;padding:0 14px 12px;scrollbar-width:thin}
+.row{width:100%;padding:13px 10px;min-height:54px;text-align:left;gap:12px;border-top:1px solid var(--line);font-weight:600}
+.row:hover,.row.active,.github:hover,.controls button:hover{background:#edf5ff;color:var(--blue)}
+.row svg{color:var(--blue);width:19px;flex-shrink:0}
+.flag{font:23px 'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;line-height:1}
+.name{flex:1;overflow-wrap:anywhere}
+#back{color:var(--blue);padding:0;margin-bottom:16px;font-weight:600}
+.controls{right:25px;bottom:42px;border-radius:12px}
+.controls button{display:grid;place-items:center;width:46px;height:46px;font-size:26px}
+.controls button+button{border-top:1px solid var(--line)}
+footer{position:absolute;bottom:0;right:0;font-size:11px;color:#50697b;background:#ffffffb8;padding:4px 9px;border-radius:6px 0 0}
+footer a:hover{text-decoration:underline}
+#tip{position:absolute;pointer-events:none;background:#142e45;color:white;padding:8px 12px;border-radius:8px;font-size:14px}
+#toggle{display:none}
+@media(max-width:960px){
+  .guide span,.subtitle{display:none}
+}
+@media(max-width:760px){
+  header{height:60px;gap:12px;padding:0 14px}
+  .github span,#release>span{display:none}
+  .brand{font-size:22px;gap:6px}
+  .compass{width:30px;height:30px}
+  #release{font-size:13px;gap:4px}
+  #date{width:130px;padding:0 6px}
+  #notice{width:max-content}
+  .github{padding:5px;border:none}
+  aside{left:10px;right:10px;width:auto;top:auto;bottom:23px;height:43%;min-height:190px}
+  aside.closed{height:54px;min-height:0}
+  .closed #list,.closed p,.closed .filter,.closed .search,.closed #back{display:none}
+  section{padding:14px 16px 0}
+  h1{font-size:19px;padding-right:35px}
+  p{display:none}
+  .search{margin-top:10px}
+  input{height:37px}
+  .filter{margin:6px 0}
+  .controls{right:12px;top:12px;bottom:auto}
+  .controls button{width:38px;height:38px}
+  #toggle{display:block;position:absolute;right:8px;top:7px;padding:12px}
+  #toggle:before{content:"";display:block;width:9px;height:9px;border:solid #294761;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .closed #toggle:before{transform:rotate(225deg)}
+  #back{margin-bottom:8px}
+}
+@media(max-width:400px){
+  header{gap:4px;padding:0 6px}
+  .brand{font-size:18px}
+  .compass{width:24px;height:24px}
+  #date{width:118px}
+}
