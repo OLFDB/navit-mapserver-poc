@@ -35,6 +35,7 @@ build step or package installation.
 | [.htaccess](.htaccess) | Apache directory index and Content Security Policy (CSP) |
 | [style.css](style.css) | Layout, calendar, responsive styles and typography |
 | [app.js](app.js) | GitHub requests, file matching, search, map rendering and downloads |
+| [version.js](version.js) | Generated Git version displayed in the footer |
 | [countries.json](countries.json) | English names, file prefixes, label positions and country boundaries |
 | [release.json](release.json) | Local fallback list if the initial GitHub request fails |
 | [navit.png](navit.png) | [Navit desktop icon](https://github.com/navit-gps/navit/blob/trunk/navit/icons/desktop_icons/128x128/navit.png) |
@@ -63,13 +64,17 @@ Check the response headers for `index.html` and confirm that
 merge the rules in the server configuration. Clients also need access to GitHub
 and the destinations of its download redirects.
 
-Rebuild the archive after editing the project files. The extracted
-`navit-mapserver/` directory is a separate copy.
+Run `python3 build.py` from the Git checkout before deployment. It updates
+`version.js`, the `navit-mapserver/` directory and the ZIP. The footer shows
+the Git tag or abbreviated commit from `git describe --tags --always`.
+The suffix `-dirty` indicates uncommitted changes to the site or documentation
+sources. The server serves the generated version without access to Git.
+Rebuild the guide first if its sources changed.
 
 ```sh
 python3 -m pip install -r docs/requirements.txt
 sphinx-build -W -b html -d /tmp/navit-guide-doctrees docs user-guide
-python3 -m zipfile -c navit-mapserver.zip .htaccess index.html app.js style.css navit.png favicon.ico dm-sans.ttf OFL.txt countries.json release.json user-guide
+python3 build.py
 python3 -m zipfile -t navit-mapserver.zip
 ```
 

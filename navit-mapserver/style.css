@@ -58,6 +58,7 @@ select{font-weight:700;margin-left:-4px;max-width:65%;padding:5px 0}
 .controls button+button{border-top:1px solid var(--line)}
 footer{position:absolute;bottom:0;right:0;font-size:11px;color:#50697b;background:#ffffffb8;padding:4px 9px;border-radius:6px 0 0}
 footer a:hover{text-decoration:underline}
+#git-version:not(:empty)::after{content:" · "}
 #tip{position:absolute;pointer-events:none;background:#142e45;color:white;padding:8px 12px;border-radius:8px;font-size:14px}
 #toggle{display:none}
 @media(max-width:960px){
