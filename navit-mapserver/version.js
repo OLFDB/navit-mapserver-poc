@@ -1,1 +1,1 @@
-document.getElementById('git-version').textContent = "Git 0abd880";
+document.getElementById('git-version').textContent = "Git 721c40b-dirty";
